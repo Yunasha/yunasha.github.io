@@ -1,7 +1,10 @@
-<!DOCTYPE html> <html lang="en">
+<!DOCTYPE html>
+<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../src/css/post.css">
     <title>Yuna.sh | A post by Yunashā</title>
 
     <!-- HTML Meta Tags -->
@@ -26,8 +29,63 @@
     <!-- Meta Tags Generated via https://www.opengraph.xyz -->
 </head>
 
-<body>
-    <h1>owo</h1>
-    <p>Page still work in progress uwu~</p>
+<body style="background-image: url('../src/img/Sunset\ Horn.png');">
+    <div class="container">
+        <div class="content">
+            <img src="../src/img/Sunset Horn.png" alt="image">
+        </div>
+        <p class="header">
+            Sunset Horn
+        </p>
+        <p class="subheader">
+            My first art. made in paint.net
+        </p>
+        <table style="width: 100%">
+            <tr>
+                <colgroup>
+                    <col style="width: 50%;">
+                </colgroup>
+                <col style="width: 50%;">
+                <td>
+                    <button class="button_under" onclick="download_file()">
+                        <p>
+                            Download Image
+                        </p>
+                    </button>
+                </td>
+                <td>
+                    <button class="button_under" onclick="copy_link()">
+                        <p>Copy Link</p>
+                    </button>
+                </td>
+            </tr>
+        </table>
+    </div>
 </body>
+<script>
+    function download_file() {
+        fetch('../src/img/Sunset Horn.png') // replace with your actual image path
+            .then(response => response.blob())
+            .then(blob => {
+                const url = window.URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'Sunset Horn.png'; // Set your desired file name
+                document.body.appendChild(a);
+                a.click();
+                a.remove();
+                window.URL.revokeObjectURL(url);
+            })
+            .catch(console.error);
+        }
+    function copy_link() {
+        const text = window.location.href;
+        navigator.clipboard.writeText(text).then(() => {
+            alert("Text copied to clipboard!");
+        }).catch(err => {
+            alert("Failed to copy: " + err);
+        });
+    }
+</script>
+
 </html>
