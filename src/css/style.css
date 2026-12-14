@@ -1,0 +1,141 @@
+html {
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: beige;
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+p,
+a {
+  margin: 0;
+  font-weight: normal;
+}
+
+h1 {
+  font-size: 1.8rem;
+}
+
+h2 {
+  font-size: 1rem;
+}
+
+h3 {
+  font-size: 0.8rem;
+}
+
+.division {
+  margin: 0.5rem;
+  border-top: 2px solid #e9e9e9;
+  border-bottom: 2px solid #868686;
+  border-radius: 2px;
+}
+
+
+.main {
+  width: min(768px, 100dvw);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  margin: 0.5rem;
+  background-color: #ffffff;
+  box-shadow:
+    0px 0px 2px #00000066,
+    0px 0px 10px #00000033,
+    0px 0px 32px #00000033;
+
+  > .header {
+    > .banner {
+      background-image: url("../img/Sunset\ Horn.png");
+      height: 120px;
+      background-position-x: center;
+      background-position-y: 62%;
+      background-size: cover;
+
+      > .profile {
+        background: linear-gradient(0deg, #ffffff, #ffffff99 100%);
+        height: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 1rem;
+        padding: 0 1rem;
+
+        > .picture-container {
+          width: 6rem;
+          height: 6rem;
+          border: 2px #4b4b4b solid;
+          border-top: 2px #e9e9e9 solid;
+          border-left: 2px #b4b4b4 solid;
+          border-bottom: 2px #868686 solid;
+          border-radius: 0.5rem;
+          box-shadow: 
+            2px 2px 3px 0 #0004,
+            4px 4px 9px 0 #0003,
+            4px 4px 12px 0 #0002
+          ;
+          overflow: hidden;
+
+          > .picture {
+            height: 100%;
+            border: 2px #b4b4b4 solid;
+            border-top: 2px #868686 solid;
+            border-left: 2px #4b4b4b solid;
+            border-bottom: 2px #e9e9e9 solid;
+            border-radius: calc(0.5rem - 2px);
+            background-image: url("../img/Atasha.png");
+            background-size: cover;
+            box-shadow: inset 0px 0px 5px 0px #0003;
+          }
+        }
+
+        > .description {
+          > h1,
+          > h2,
+          > h3 {
+            text-shadow: 0 0 0.3rem #ffffff99;
+          }
+          > h1 {
+            margin-bottom: 0.25rem;
+          }
+        }
+      }
+
+      @media screen and (max-width: 620px) {
+        > .profile {
+          justify-content: center;
+
+          > .picture-container {
+            width: 4rem !important;
+            height: 4rem !important;
+          }
+
+          > .description {
+            > h1 {
+              font-size: 1.4rem;
+            }
+            > h2 {
+              font-size: 0.8rem;
+            }
+            > h3 {
+              font-size: 0.6rem;
+            }
+          }
+        }
+      }
+
+      
+    }
+  }
+
+  > .body {
+  }
+}
