@@ -1,141 +1,144 @@
-html {
-  font-family:
-    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
-    Arial, sans-serif;
+@font-face {
+  font-family: "Open Sans";
+  src: url("../font/OpenSans-VariableFont_wdth_wght.woff2") format("woff2");
 }
 
-body {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  background-color: beige;
-  margin: 0;
+@font-face {
+  font-family: "Open Sans Italic";
+  src: url("../font/OpenSans-Italic-VariableFont_wdth_wght.woff2")
+    format("woff2");
+}
+
+:root {
+  --bg-gloss-light: linear-gradient(
+    hsl(190 100% 98% / 1) 10%,
+    hsl(190 15% 90% / 1) 50%,
+    hsl(190 10% 80% / 1) 50%,
+    hsl(190 20% 90% / 1) 90%
+  );
+  --bg-gloss-dark: linear-gradient(
+    hsl(190 5% 35% / 1) 1%,
+    hsl(190 5% 45% / 1) 15%,
+    hsl(190 5% 25% / 1) 50%,
+    hsl(190 5% 10% / 1) 50%,
+    hsl(190 5% 15% / 1) 90%
+  );
 }
 
 h1,
-h2,
-h3,
-p,
-a {
+h2 {
   margin: 0;
+  font-size: 1rem;
   font-weight: normal;
 }
 
-h1 {
-  font-size: 1.8rem;
+p {
+  font-size: 12px;
+  margin: 0;
 }
 
-h2 {
-  font-size: 1rem;
+body {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  font-family: "Open Sans", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
-h3 {
-  font-size: 0.8rem;
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image: url("../img/asadal_stock_154.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  filter: blur(8px);
+  transform: scale(1.05);
+  pointer-events: none;
 }
 
-.division {
-  margin: 0.5rem;
-  border-top: 2px solid #e9e9e9;
-  border-bottom: 2px solid #868686;
-  border-radius: 2px;
+#body {
+  width: 100dvw;
+  max-width: min(768px, calc(100dvw - 16px));
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  margin: 8px;
+  /* background-color: white; */
+  /* height: 100px; */
 }
 
-
-.main {
-  width: min(768px, 100dvw);
-  border-radius: 0.5rem;
-  overflow: hidden;
-  margin: 0.5rem;
-  background-color: #ffffff;
+#banner {
+  background: var(--bg-gloss-light);
+  padding: 8px;
+  border-radius: 4px;
+  /* margin: 8px; */
+  border: 1px solid #777;
   box-shadow:
-    0px 0px 2px #00000066,
-    0px 0px 10px #00000033,
-    0px 0px 32px #00000033;
+    0 4px 8px #0006,
+    0 2px 12px #0004,
+    0 0px 16px #0002;
 
-  > .header {
-    > .banner {
-      background-image: url("../img/Sunset\ Horn.png");
-      height: 120px;
-      background-position-x: center;
-      background-position-y: 62%;
-      background-size: cover;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
 
-      > .profile {
-        background: linear-gradient(0deg, #ffffff, #ffffff99 100%);
-        height: 100%;
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        gap: 1rem;
-        padding: 0 1rem;
+#profile {
+  width: 84px;
+}
 
-        > .picture-container {
-          width: 6rem;
-          height: 6rem;
-          border: 2px #4b4b4b solid;
-          border-top: 2px #e9e9e9 solid;
-          border-left: 2px #b4b4b4 solid;
-          border-bottom: 2px #868686 solid;
-          border-radius: 0.5rem;
-          box-shadow: 
-            2px 2px 3px 0 #0004,
-            4px 4px 9px 0 #0003,
-            4px 4px 12px 0 #0002
-          ;
-          overflow: hidden;
+#profile-desc {
+  > h1 {
+    font-weight: 600;
+    font-size: 22px;
+    text-shadow: 0 2px 4px white;
+    color: hsl(210 5% 20% / 1);
+  }
+  > h2 {
+    font-family: "Open Sans Italic";
+    font-weight: 200;
+    text-shadow: 0 2px 4px white;
+    color: hsl(210 5% 20% / 1);
+  }
+}
 
-          > .picture {
-            height: 100%;
-            border: 2px #b4b4b4 solid;
-            border-top: 2px #868686 solid;
-            border-left: 2px #4b4b4b solid;
-            border-bottom: 2px #e9e9e9 solid;
-            border-radius: calc(0.5rem - 2px);
-            background-image: url("../img/Atasha.png");
-            background-size: cover;
-            box-shadow: inset 0px 0px 5px 0px #0003;
-          }
-        }
+.vertical-divider {
+  border-left: 1px solid #00000030;
+  border-right: 1px solid #00000040;
+  border-radius: 2px;
+  height: stretch;
+}
 
-        > .description {
-          > h1,
-          > h2,
-          > h3 {
-            text-shadow: 0 0 0.3rem #ffffff99;
-          }
-          > h1 {
-            margin-bottom: 0.25rem;
-          }
-        }
-      }
+#main-content {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid black;
+  background: hsl(0deg 0% 100% / 25%)
+}
 
-      @media screen and (max-width: 620px) {
-        > .profile {
-          justify-content: center;
+#row-1 {
+  min-height: 480px;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
 
-          > .picture-container {
-            width: 4rem !important;
-            height: 4rem !important;
-          }
-
-          > .description {
-            > h1 {
-              font-size: 1.4rem;
-            }
-            > h2 {
-              font-size: 0.8rem;
-            }
-            > h3 {
-              font-size: 0.6rem;
-            }
-          }
-        }
-      }
-
-      
-    }
+  > div {
+    background-color: white;
+    min-width: 0;
   }
 
-  > .body {
+  > #row-1-a {
+    flex: 1;
+  }
+
+  > #row-1-b {
+    flex: 2;
   }
 }
