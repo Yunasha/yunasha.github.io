@@ -4,30 +4,172 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./src/css/style.css" />
-    <title>Document</title>
+    <script src="./src/js/tabs.js"></script>
+    <script type="module" src="./src/js/time.js"></script>
+    <script type="module" src="./src/js/blog.js"></script>
+    <title>P:RS</title>
   </head>
   <body>
     <div id="body">
       <div id="banner">
-        <img src="./src/img/huh.png" alt="icon" id="profile" />
+        <img src="./src/img/Atasha.png" alt="yunasha" id="profile" />
 
-        <div class="vertical-divider"></div>
+        <div class="vertical-divider light thin"></div>
 
         <div id="profile-desc">
-          <h1>Yunashā Hotorā</h1>
-          <h2>Reckoner Wizard, Speechloresmith, Gleeman, Fingrycraftman</h2>
+          <h1>Project: Reclaiming Solomon</h1>
+          <h2>In betrayal of fate, in deviance of god</h2>
         </div>
       </div>
 
-      <div id="main-content">
+      <!-- <marquee behaviour="scroll" scrollamount=8">
+        NEW: railway Mapping tool for the Nguhcraft server! ease your pain
+        on browsing and navigating the complex railway connection!
+      </marquee> -->
+
+      <div class="window">
+        <div class="window-titlebar">
+          <img src="./src/img/icon/Journal_104.png" alt="icon" />
+          <h1>Webpage Explorer - Introduction</h1>
+        </div>
 
         <div id="row-1">
-          <div id="row-1-a"></div>
-          <div id="row-1-b"></div>
-        </div>
-      
-      </div>
+          <div id="row-1-a">
+            <div id="navbar-title">
+              <h1>In your interest:</h1>
+            </div>
+            <ul>
+              <li><a href="#">See my projects</a></li>
+              <li><a href="#">Gallery of my arts</a></li>
+              <li><a href="#">Bookmarks of websites I save</a></li>
+              <li><a href="#">My bucket list</a></li>
+              <li><a href="#">Other links and webring</a></li>
+            </ul>
+          </div>
+          <div id="row-1-b">
+            <div id="nav-bar">
+              <div class="nav-item">
+                <button tab-button="info-default" tab-active>Home</button>
+              </div>
+              <div class="nav-item">
+                <div class="vertical-divider dark fat"></div>
+                <button tab-button="info-about">About me</button>
+              </div>
+              <div class="nav-item">
+                <div class="vertical-divider dark fat"></div>
+                <button tab-button="info-place">This place</button>
+              </div>
+              <div class="nav-item">
+                <div class="vertical-divider dark fat"></div>
+                <button tab-button="info-blog">Journal</button>
+              </div>
+            </div>
 
+            <div id="row-1-b-content">
+              <div tab-content="info-default">
+                <div id="info-title">
+                  <img src="./src/img/icon/netcenter_7.png" alt="globe" />
+                  <div>
+                    <h1>Oh? heya, Visitor!</h1>
+                    <p>Start exploring by pressing the tabs above.</p>
+                  </div>
+                </div>
+                <img src="./src/img/huh.png" alt="huh" id="info-img" />
+              </div>
+              <div tab-content="info-about" tab-gone>
+                <p class="quote">
+                  You really want to learn things about me? well~... -w-
+                </p>
+                <h1>Heya everyone!</h1>
+                <p>
+                  My e-name is Yunashā Hotorā Ushīyara, or just call me Yunashā.
+                  Currently I am <span id="age-text">[age]</span> year olds.
+                  Just an Indonesian in Indonesia, speaking languages like
+                  Indonesian, Javanese, and English. Tried to learn Dutch for
+                  the lulz.
+                </p>
+                <p>
+                  Currently studying compsci in a university I shall not
+                  disclose. Been doing programming since I was in elementary
+                  school despite the technological limitation. What got me
+                  hooked on it was watching modded Minecraft videos on youtube.
+                </p>
+                <h1>Quick facts</h1>
+                <table id="info-table">
+                  <tbody>
+                    <tr>
+                      <td>OCs name</td>
+                      <td>
+                        Yunashā Hotorā, Atashā Newurashīka, Ærzantax'a Arianax
+                      </td>
+                    </tr>
+                    <!-- <tr> <td>Pronouns</td><td>he/him, dia, هو/له, 他, hij/hem, ᑖᓐᓇ/ᐅᓇ, dhèwèké, он/его, सः/तम्, 그, yena, ол/оған, அவர்/அவனை, hän, ລາວ, anh ấy/cậu ấy, เขา/ของเขา, ⵏⴻⵜⵜⴰ, αυτός, ཁོ, እሱ/እሱን, taanna, тэр, նա/նրան, ის, ಅವನು/ಅವನನ್ನು, тој/него, 彼／男性, Иара, ai/tij, or any (masculine) singular 3rd person pronouns</td> </tr> -->
+                    <tr>
+                      <td>Hobby</td>
+                      <td>
+                        Programming, webdev, conlang, worldbuilding, digital
+                        art, music, bit of graphic design, some animation,
+                        Minecraft building, rhythm game like Geometry Dash and Project: Rusher.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Spoken language</td>
+                      <td>Indonesian, Javanese, English</td>
+                    </tr>
+                    <tr>
+                      <td>Programming language</td>
+                      <td>
+                        Python, Javascript, CSS,
+                        HTML, a bit of Godot, Learning C++, tried PHP and Rust.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Community</td>
+                      <td>
+                        Agma Schwa and the Children of Nguh, Furry, Aliucord
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Other fun facts</td>
+                      <td>
+                        Helped translating Casualties Unkown to Indonesian. <br>
+                        Made one usable esolang. <br>
+                        Don't like durian. <br>
+                        Sensitive to dust. <br>
+                        Comfort food is a stir fried eggplant <br>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div tab-content="info-place" tab-gone>
+                <p class="quote">
+                  Looking for something here?...
+                </p>
+                <h1>
+                  What is this place?
+                </h1>
+                <p>
+                  Well, welcome to my home... thingy... basically it's the place for me to show y'all what I got. About the name, Project: Reclaiming Solomon is a references to my worldbuilding which you can see on below. The UI design itself is called frutiger aero, and based on Windows 7 which I love aesthetically. 
+                </p>
+                <h1>
+                  What I can find here?
+                </h1>
+                <p>
+                  Pretty much anything about my stuff. There's my arts, music, coding projects, worldbuilding, dairy / miniblog, and other stuff I want to share. You may also find some easter egg if you're lucky enough :3
+                </p>
+                <p class="quote">If I actually remember to put it in that is...</p>
+
+              </div>
+              <div tab-content="info-blog" tab-gone>
+                <p class="quote">
+                  You shouldn't be seeing this text... something went wrong on loading the data...
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </body>
 </html>
